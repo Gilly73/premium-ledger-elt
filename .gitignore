@@ -1,0 +1,42 @@
+.env
+__pycache__/
+*.pyc
+.mypy_cache/
+.pytest_cache/
+.buckets/
+data/
+buckets/
+
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.build/
+dist/
+build/
+.venv/
+venv/
+.env
+.env.*
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# --- Editors/OS ---
+.DS_Store
+.vscode/
+.idea/
+
+# --- Docker ---
+**/.docker/
+docker-compose.override.yml
+
+# --- Node (if any frontend) ---
+node_modules/
+

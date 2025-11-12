@@ -1,0 +1,6 @@
+{"policy_number":"P1000","customer_key":"CUST-328B","product_code":"HOME","policy_effective_date":"2024-01-04","policy_end_date":"2024-02-03","currency":"USD","created_at":"2024-01-04T08:15:00Z"}
+{"policy_number":"P1001","customer_key":"CUST-130A","product_code":"HOME","policy_effective_date":"2024-01-04","policy_end_date":"2024-02-03","currency":"USD","created_at":"2024-01-04T13:02:00Z"}
+{"policy_number":"P1002","customer_key":"CUST-765F","product_code":"TRAVEL","policy_effective_date":"2024-01-08","policy_end_date":"2024-02-07","currency":"USD","created_at":"2024-01-08T06:45:00Z"}
+{"policy_number":"P1003","customer_key":"CUST-928A","product_code":"HOME","policy_effective_date":"2024-01-14","policy_end_date":"2024-04-13","currency":"EUR","created_at":"2024-01-14T18:17:00Z"}
+{"policy_number":"P1004","customer_key":"CUST-320C","product_code":"TRAVEL","policy_effective_date":"2024-01-23","policy_end_date":"2025-01-22","currency":"EUR","created_at":"2024-01-23T08:09:00Z"}
+{"policy_number":"P1005","customer_key":"CUST-452E","product_code":"TRAVEL","policy_effective_date":"2024-01-03","policy_end_date":"2025-01-02","currency":"GBP","created_at":"2024-01-03T11:54:00Z"}
